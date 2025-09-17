@@ -1,0 +1,233 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+
+}
+body{
+    margin: 0;
+    font-family: Arial, sans-serif;
+
+
+}
+header {
+    width: 100%;
+    height: 50px;
+    background-color: #f0f0f0;
+    position: fixed;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 200px;
+    z-index: 999;
+
+}
+.logo a{
+    display: flex;
+    margin:0 50px 0 0;
+    color: blueviolet;
+    text-decoration: none;
+    font-weight: 800;
+    font-size: 1.8em;
+    text-transform: uppercase;
+    transition: 0.7s ease;
+}
+.logo a:hover{
+    transition: 0.7s ease;
+    color: rgb(53, 13, 93);
+    
+
+}
+.navigation a{
+    display: inline-block;
+    padding: 30px;
+    color: blueviolet;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 1em;
+    text-transform: uppercase;
+    transition: 0.7s ease;
+
+ 
+}
+.navigation a:hover{
+    transform:scale(1.1) ;
+    transition: 0.7s ease;
+    color: rgb(53, 13, 93);
+
+}
+section{
+padding: 100px 200px;
+}
+.main{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    min-height: 100vh;
+    background-color: rgb(0, 0, 60);
+    flex-direction: row;
+    flex-wrap: wrap;
+
+    
+}
+.main h2{
+    color: #f0f0f0;
+    font-size: 1.2em;
+    font-weight: 200;
+}
+.main h2  span h1 {
+    color:blueviolet ;
+    font-weight: 800;
+    font-size: 1.8em;
+    letter-spacing:3px;
+    display: inline-block;
+    
+    margin-top: 20px;
+
+}
+.image{
+    position: absolute;
+    top: 25%;
+    right: 100px;
+    width: 400px;
+    height: auto;
+    border-radius: 50%;
+    overflow: hidden;
+  
+}
+.image img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+/* From Uiverse.io by cssbuttons-io 
+button {
+    align-items: center;
+    background-image: linear-gradient(144deg, #af40ff, #5b42f3 50%, #00ddeb);
+    border: 0;
+    border-radius: 8px;
+    box-shadow: rgba(151, 65, 252, 0.2) 0 15px 30px -5px;
+    box-sizing: border-box;
+    color: #ffffff;
+    display: flex;
+    font-size: 18px;
+    justify-content: center;
+    line-height: 1em;
+    max-width: 100%;
+    min-width: 140px;
+    padding: 3px;
+    text-decoration: none;
+    user-select: none;
+    -webkit-user-select: none;
+    touch-action: manipulation;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: all 0.3s;
+    margin-bottom: 20px;
+  }
+  
+  button:active,
+  button:hover {
+    outline: 0;
+  }
+  
+  button span {
+    background-color: rgb(5, 6, 45);
+    padding: 16px 24px;
+    border-radius: 6px;
+    width: 100%;
+    height: 100%;
+    transition: 300ms;
+  }
+  
+  button:hover span {
+    background: none;
+  }
+  
+  button:active {
+    transform: scale(0.9);
+  } */
+  
+.btn{
+    text-decoration: none;
+    font-size: 1.2em;
+    font-weight: 300;
+    color: #f0f0f0;
+    background-color: blueviolet;
+    display: inline-block;
+    padding: 1em 2em;
+    letter-spacing: 1px;
+    border-radius: 15px;
+    margin-bottom: 40px;
+    transition: 0.7s ease;
+
+}
+.btn:hover{
+    transform:scale(1.1) ;
+    transition: 0.7s ease;
+background-color:  rgb(53, 13, 93);
+}
+
+
+.social a{
+    color: #f0f0f0;
+    padding-right: 30px;
+    font-size: 1.5em;
+    transition: 0.7s ease;
+
+}
+.social :hover{
+    transform: scale(1.2);
+    transition: 0.7s ease;
+
+}
+.cards h1{
+    
+    display: flex;
+    justify-content: center;
+    color: blueviolet;
+    font-size: 1.6em;
+    font-weight: 900;
+    text-transform: uppercase;
+  
+}
+.card-one {
+    display: flex;
+    font-size: 1.8em;
+    justify-content: center;
+    flex-direction: row;
+    flex-wrap: wrap;
+    padding-left:  40px ;
+}
+.web{
+    width: 250px;
+    height: 360px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    padding: 25px;
+    margin: 15px;
+    transition: 0.7s ease;
+    box-shadow: 0 5px 25px rgba(1, 1, 1, 15%);
+
+}
+.web:hover{
+    transform: scale(1.1);
+    transition: 0.7s ease;
+
+}
+.icon{
+    font-size: 3em;
+    text-align: center;
+    margin-left: 27px;
+}
+.web h2{
+    color:  rgb(61, 7, 113);
+    font-size: 1em;
+    font-weight: 600;
+    margin: 10px;
+}
+.info p{
+    color: black;
+    font-size: .7em;
+}
